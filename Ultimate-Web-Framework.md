@@ -8,7 +8,6 @@ The baseline: UNIX shell
 "Small pieces loosely joined" -- at its best, everything just snaps together.
 Modules feel like they were all designed by the same creator.
 
-
 # Themes
 
 ## Modular
@@ -56,3 +55,11 @@ Modules feel like they were all designed by the same creator.
 * Size and Helpfulness
 * Granularity of Authority
 * Explicitness of Decision Making (cf. ZeroMQ http://rfc.zeromq.org/spec:16)
+
+# Hypothesis
+
+1. The key tension is between modularity and coherency
+2. If we could solve (1) in a really fine-grained yet high-performance way, everything else is straightforward
+3. This would enable low barriers to entry (innovation) with high barriers to exit (defect)
+4. This requires a scalable mechanism for modularization all the way up and down
+5. Requires uniform naming and strict access controls to ensure coherency

@@ -1,5 +1,4 @@
-What do we like and dislike
-What could we imagine being better
+What do we like and dislike. What could we imagine being better.
 
 The ideal system:
 - completely modular in terms of being able to reuse, swap, and update at will

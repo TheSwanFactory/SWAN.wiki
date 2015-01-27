@@ -65,3 +65,4 @@ Modules feel like they were all designed by the same creator.
 5. Requires uniform naming and strict access controls to ensure coherency
 6. For performance, use link-time binding of names (vs. compile-time or run-time)
 7. Requires rich metadata (annotations?) about who uses what, when and how
+8. For maximal performance, need easy way to support multiple back-ends (asm.js, real ASM, etc.)

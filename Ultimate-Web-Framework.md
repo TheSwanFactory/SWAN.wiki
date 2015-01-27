@@ -64,4 +64,4 @@ Modules feel like they were all designed by the same creator.
 4. This requires a scalable mechanism for modularization all the way up and down
 5. Requires uniform naming and strict access controls to ensure coherency
 6. For performance, use link-time binding of names (vs. compile-time or run-time)
-7. Must preserve rich metadata (source code?) about who uses what when 
+7. Requires rich metadata (source code?) about who uses what when 

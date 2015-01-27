@@ -70,12 +70,14 @@ Modules feel like they were all designed by the same creator.
 # Proposal
 
 The central concepts we must tackle head on are:
+
 * Naming and Interfaces
 * Access Control
 * Composition
 * Annotation
 
 To enable us to focus on these semantics, we use a very lightweight syntax known as SWAN:
+
 1. Scoped
 2. Worlds
 3. Abstraction

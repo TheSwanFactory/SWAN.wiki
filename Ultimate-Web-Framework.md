@@ -12,19 +12,19 @@ Modules feel like they were all designed by the same creator.
 
 # Themes
 
-## Modularity
-* Extensibility
-* Evolvability
+## Modular
+* Extensible
+* Evolvable
 * Updates and packaging
 * Encapsulation: Who has access to what
 
-## Consistency/Uniformity
+## Consistent / Uniform
 * Methods and variables
 * Interfaces and idioms
 * Server vs. Client code
 * Code / HTML / CSS / JavaScript
 
-## Dynamism
+## Dynamic
 * Flexible
 * Inspectable / debuggable
 * Responsive / Reactive
@@ -37,22 +37,22 @@ Modules feel like they were all designed by the same creator.
 * Parallelism
 * Easy way to collapse indirection
 
-## Comprehensiveness
+## Comprehensive
 * Protocols
 * Persistence
 * Configuration
 * Scaffolding (?)
 * Documentation
 
-## Accessibility
+## Accessible
 * Trivial apps (PHP)
 * Visual creation (Visual Basic, DreamWeaver)
 * Portability
 * Batteries included
 * Infrastructure (Meteor, Heroku)
 
-## Community
-* Welcoming
+## Welcoming
+* Community Culture
 * Policies for Becoming a Contributor (cf. The Hammer Stack?)
 * Size and Helpfulness
 * Granularity of Authority

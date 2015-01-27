@@ -81,4 +81,4 @@ To enable us to focus on these semantics, we use a very lightweight syntax known
 3. *Abstraction* mechanisms
 4. *Notation* describing effect
 
-At this point, this is all just unsubstantiated dreaming.
+At this point, this is all just unsubstantiated dreaming. The goal is to actually implement this in time for the Onward! programming conference in October, 2015.

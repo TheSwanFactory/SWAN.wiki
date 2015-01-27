@@ -1,10 +1,8 @@
-What do we like and dislike. What could we imagine being better.
-
-The ideal system:
-- completely modular in terms of being able to reuse, swap, and update at will
+The ideal system for web development would:
+- be completely modular in terms of being able to reuse, swap, and update at will
 - feel monolithic in terms of presenting a simple, coherent interface to do everything
 
-The baseline: UNIX shell
+Our model is the UNIX shell
 "Small pieces loosely joined" -- at its best, everything just snaps together.
 Modules feel like they were all designed by the same creator.
 
@@ -78,7 +76,9 @@ The central concepts we must tackle head on are:
 
 To enable us to focus on these semantics, we use a very lightweight syntax known as SWAN:
 
-1. Scoped
-2. Worlds
-3. Abstraction
-4. Notation
+1. *Scoped* names
+2. self-contained *Worlds* 
+3. *Abstraction* mechanisms
+4. *Notation* describing effect
+
+At this point, this is all just unsubstantiated dreaming.

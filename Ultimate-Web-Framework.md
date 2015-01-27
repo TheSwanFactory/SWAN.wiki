@@ -56,7 +56,7 @@ Modules feel like they were all designed by the same creator.
 * Granularity of Authority
 * Explicitness of Decision Making (cf. ZeroMQ http://rfc.zeromq.org/spec:16)
 
-# Hypothesis
+# Requirements
 
 1. The key tension is between modularity and coherency
 2. If we could solve (1) in a really fine-grained yet high-performance way, everything else is straightforward
@@ -66,3 +66,17 @@ Modules feel like they were all designed by the same creator.
 6. For performance, use link-time binding of names (vs. compile-time or run-time)
 7. Requires rich metadata (annotations?) about who uses what, when and how
 8. For maximal performance, need easy way to support multiple back-ends (asm.js, real ASM, etc.)
+
+# Proposal
+
+The central concepts we must tackle head on are:
+* Naming and Interfaces
+* Access Control
+* Composition
+* Annotation
+
+To enable us to focus on these semantics, we use a very lightweight syntax known as SWAN:
+1. Scoped
+2. Worlds
+3. Abstraction
+4. Notation

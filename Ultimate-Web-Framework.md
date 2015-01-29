@@ -71,14 +71,16 @@ The central concepts we must tackle head on are:
 
 * Naming and Interfaces
 * Access Control
-* Composition
-* Annotation
+* Composition of Modules
+* Interface Annotation
 
 To enable us to focus on these semantics, we use a very lightweight syntax known as SWAN:
 
 1. *Scoped* names
-2. self-contained *Worlds* 
+2. Self-contained *Worlds* 
 3. *Abstraction* mechanisms
 4. *Notation* describing effect
 
 At this point, this is all just unsubstantiated dreaming. The goal is to actually implement this in time for the Onward! programming conference in October, 2015.
+
+See also: http://www.quora.com/I-recently-noticed-that-some-companies-developers-migrated-or-adopted-Go-language-over-Node-js-Why-is-that

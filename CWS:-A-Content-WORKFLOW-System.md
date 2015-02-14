@@ -6,6 +6,7 @@ CWS is built on top of SWAN, a lightweight DSL designed for seamlessly abstracti
 - HTML
 - CSS
 - JavaScript
+- DNS
 - Authentication
 - Persistence
 

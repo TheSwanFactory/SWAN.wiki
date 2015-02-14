@@ -1,4 +1,4 @@
-CWS is the world's first universal Content Workflow System. The ultimate goal is to provide a comprehensive web solution that is easier to use out-of-the-box the Wordpress, yet more developer-friendly than Ruby on Rails.
+CWS is the world's first universal Content Workflow System. The ultimate goal is to provide a comprehensive web solution that is easier to use out-of-the-box than Wordpress, yet more developer-friendly than Ruby on Rails.
 
 # SWAN
 CWS is built on top of SWAN, a lightweight DSL designed for seamlessly abstracting and composing the full range of web technologies, including:

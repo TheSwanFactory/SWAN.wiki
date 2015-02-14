@@ -16,7 +16,7 @@ SWAN is:
 
 # NoSQL
 
-CWS grew out of a project at The Swan Factory called **AWANA**: *Abstracting Wordpress Atop Node APIs* (---- later changed to 'NoSQL APIs'. Using a NoSQL database makes it easy to store arbitrary metadata with every document object, which is traditionally the main barrier to extending a system like Wordpress.
+CWS grew out of a project at The Swan Factory called **AWANA**: *Abstracting Wordpress Atop Node APIs* -- later changed to 'NoSQL APIs'. Using a NoSQL database makes it easy to store arbitrary metadata with every document object, which is traditionally the main barrier to extending a system like Wordpress.
 
 Traditionally, the lack of referential integrity and formal schemas in NoSQL makes it difficult to use as the system of record for production environments.  CWS solves this problem by using a typed, versioned runtime, which mediates all data access to what are mostly immutable objects.  Every object tracks its dependencies in both directions, making it easy to recover from single points of failure. That way, most reads simply grab the latest cached document, but edits and writes always traverse the dependency graph to ensure either consistency or smart merging a la git.
 

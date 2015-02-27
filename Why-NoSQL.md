@@ -1,5 +1,7 @@
 # Why NoSQL
 
+And how can we do better.  Another thought experiment.
+
 ## Definition
 
 ### NoSQL
@@ -13,8 +15,8 @@ The data structures used by NoSQL databases (e.g. key-value, graph, or document)
 
 ### CAP theorem
 http://en.wikipedia.org/wiki/CAP_theorem
-it is impossible for a distributed computer system to simultaneously provide all three of the following guarantees:[1][2][3]
 
+> it is impossible for a distributed computer system to simultaneously provide all three of the following guarantees:[1][2][3]
 * Consistency (all nodes see the same data at the same time)
 * Availability (a guarantee that every request receives a response about whether it succeeded or failed)
 * Partition tolerance (the system continues to operate despite arbitrary message loss or failure of part of the system)
@@ -40,7 +42,7 @@ The things that We Swans are most interested in:
 ## What Would Be Better
 
 * Very lightweight
-* Can handle structure and unstructured data
+* Can handle structured and unstructured data
 * Has a robust mechanism for specifying invariants
 * In particular, immutability is a first-class property
 
@@ -74,10 +76,13 @@ The things that We Swans are most interested in:
 # "Hello Gar"
 # Fubar [.0 "Hello Bar, .1 "Hello Gar"]
 ```
-The trick is doing this across non-trivial dependencies.
+The trick is doing this efficiently across non-trivial dependencies.
+
+### Reactive Databases
 
 What we ideally want is just a fast in-memory cache of valid web pages.
-Which are generate in advance if we know we'll need them, but lazily if they are rare
+
+Which are generated in advance if we know we'll need them, but lazily if they are rare.
 
 In the default case, we generate web pages whenever the data changes (since we assume that is rare compared to reads).
 
@@ -93,7 +98,8 @@ A Calculus for Reactive Databases (2000)
 
 See also: Constraint Datbases http://citeseerx.ist.psu.edu/viewdoc/summary;jsessionid=A2E3D438A6F8AC4DC2EF71FBEE8F27B8?doi=10.1.1.47.4578
 
-Why does everyone build algebras instead of products?!?!
+Side note: Why does everyone build algebras instead of products?!?!
+(Answer: to get tenure)
 
 ### Requirements
 
@@ -101,30 +107,34 @@ Why does everyone build algebras instead of products?!?!
 - Dynamic properties
 - SWAN semantics for dependency resolution
 - RESTful CRUD API
-- Rock-solid totally awesome version management at the git level
+- Rock-solid totally awesome version management as good as git
 - Really cheap faulting / dirty pages
 
 Is that it?!?
 
-## Why is this a bad idea
+## Why this is a bad idea
 
 ### No formal schemas screw up migration
-A.  We never care about the underlying data. We only care about the exposed names.  Legacy systems can continue to read data using older names
+
+1. We never care about the underlying data. 
+2. We only care about the exposed names.
+3. Legacy systems can continue to read data using older names
 
 ### Keeping data around forever gets expensive and slow
-A. We keep in memory what we know we need, on disk what we know we want, archive the rest via a uniform high-latency interface
-B. It won't be that hard to implement Git-style riffing
-C. We don't need to store service quantities if we have the primitives
+
+1. We keep in memory what we know we need, on disk what we know we want, archive the rest via a uniform high-latency interface
+2. It won't be that hard to implement Git-style riffing
+3. We don't need to store service quantities if we have the primitives
 
 ### Automatic subscription can make for really long writes
 Example: multiple players in an MMO
 
-A. Mostly bad for checking non-dependency
-B. Push validation onto the client (view layer)
-C. Handle exception after the fact rather than pre-checking
-D. Lazy recalculation (just dirty the affected values)
+1. Mostly bad for checking non-dependency
+2. Push validation onto the client (view layer)
+3. Handle exception after the fact rather than pre-checking
+4. Lazy recalculation (just dirty the affected values)
 
 ### This takes over most of the stack
 
-A. The goal is world domination after all
-B. The premise is that the existing layering is fundamentally evil and must be destroyed
+1. The goal is world domination after all
+2. The premise is that the existing layering is fundamentally evil and must be destroyed

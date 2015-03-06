@@ -15,6 +15,9 @@ _ Get up and pray social aspect
 - Events
 - YouVersion social, data exhaust
 
+# Inside Out Project Management
+Aspirations & Affiliations
+
 - What other people like me are doing
 
 L
